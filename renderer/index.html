@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'">
+<title>AI 사무실</title>
+<link rel="stylesheet" href="../node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="company">AI 사무실</h1><p id="head-note"></p>
+  <nav><button id="b-hire" class="lead">직원 채용</button><button id="b-meet">회의 소집</button><button id="b-term">터미널</button><button id="b-acct">계정</button><button id="b-set">설정</button></nav>
+</header>
+<main>
+  <section id="floor" aria-label="사무실">
+    <div id="scene"><div id="stage"><canvas id="cv" role="img" aria-label="직원들이 일하고 쉬는 픽셀 사무실"></canvas><div id="ov"></div></div></div>
+    <ul id="roster" aria-label="직원 목록"></ul>
+  </section>
+  <aside id="panel" aria-live="off"></aside>
+</main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="../node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+<script src="sprites.js"></script>
+<script src="office.js"></script>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
